@@ -192,8 +192,8 @@ class LabelVolumes(data.Dataset):
 
 
 class SliceDataset(LabelVolumes):
-    """Observes a fixed set of full slices per case (e.g. three orthogonal slices, or a single
-    slice along one axis). The slices are chosen once, when the dataset is created.
+    """Observes a fixed set of full slices per case (e.g. three orthogonal slices, or three
+    slices along one axis). The slices are chosen once, when the dataset is created.
     """
     def __init__(self, labels_dir: Path, casenames: List[str],
                  slice_id_generator: Callable[[torch.Tensor], torch.Tensor], verbose: bool):
